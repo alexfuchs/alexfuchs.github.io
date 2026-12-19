@@ -73,10 +73,10 @@ h3.cty{font-size:26px;margin:6px 0 14px}
 
 <header class="band hero"><div class="in">
 <p style="margin-bottom:18px"><a href="/ferien.html" style="color:#cfe1e5">← alexfuchs.github.io · Ferien</a></p>
-<h1>Seoul, Kyoto und Tokio in vier Wochen, rund CHF 5’150 für zwei</h1>
+<h1>Seoul, Kyoto und Tokio in vier Wochen, rund CHF 5’100 für zwei</h1>
 <p>1.–28. Februar 2027. Flug nach Seoul, mit der Nachtfähre nach Japan, in Japan nur mit dem Zug, Rückflug ab Tokio. Hotels mit 4★ oder Airbnb-Superhost, höchstens $150 (≈ CHF 130) pro Nacht inklusive aller Steuern und Gebühren. Preise live geprüft am 19.12.2026; noch nichts gebucht.</p>
 <div class="tot">
-<div><b>CHF 1'909</b><span>Flüge, 2 Personen</span></div>
+<div><b>CHF 1'866</b><span>Flüge, 2 Personen</span></div>
 <div><b>CHF 2'602</b><span>Hotels, 25 Nächte</span></div>
 <div><b>≈ CHF 633</b><span>Fähre und Züge</span></div>
 </div>
@@ -142,6 +142,7 @@ h3.cty{font-size:26px;margin:6px 0 14px}
 <h2>Flüge: hin nach Seoul, zurück ab Tokio</h2>
 <p>Google Flights, Economy, inkl. Steuern, total für 2. SWISS fliegt nicht selbst nach Seoul: auf dem Hinweg gibt es SWISS nur mit Umsteigen (Warschau mit LOT, Hongkong mit Cathay). Die beiden SWISS-Preise wurden am 19.12.2026 direkt in CHF als ein Ticket (hin Seoul, zurück ab Tokio) abgefragt. Hin SWISS/LOT plus zurück SWISS nonstop gibt es nur als zwei Tickets: CHF 4'405. Darauf achten, dass ein Koffer im Tarif enthalten ist. Gratis-Storno hängt vom Tarif ab (unbekannt, bis einer gewählt ist).</p>
 <div class="grid" id="fl"></div>
+<p class="note" style="margin-top:14px;color:#cfe1e5">Nonstop: Zurück fliegt SWISS täglich nonstop Narita → Zürich (geprüft auf swiss.com für den 28. Feb.). Hin gibt es im Winter keinen Nonstop-Flug Zürich → Seoul: swiss.com zeigt am 1. Feb. nur Verbindungen mit Umstieg, und Korean Air fliegt nonstop erst wieder ab So 28. März 2027. Preise KLM/Air France und Etihad: Skyscanner, 19.12.2026, je ein Ticket für 2 Personen, höchstens 1 Umstieg. Einen Tag früher oder später ist nicht günstiger (31. Jan. ab CHF 1'980; 2. Feb. gleich teuer, aber eine Nacht in Seoul weniger).</p>
 </div></section>
 
 <section class="band" id="ferry"><div class="in">
@@ -234,10 +235,10 @@ const tot=seg.reduce((a,s)=>a+s[1],0);
 $("bar").innerHTML=seg.map(s=>`<div style="width:${s[1]/tot*100}%;background:${s[2]}" title="${s[0]}">${s[1]>2?s[0]:""}</div>`).join("");
 
 const fl=[
-["Bestes Gesamtpaket","KLM hin, Air France zurück","≈ CHF 1'909","Mo 1. Feb.: Zürich 17:30 → Amsterdam → Seoul 16:55 am Folgetag (15 h 25)","So 28. Feb.: Tokio Haneda 22:55 → Paris → Zürich Mo 1. März 09:50 (18 h 55)",1],
+["Bestes Gesamtpaket","KLM hin, Air France zurück","CHF 1'866","Mo 1. Feb.: Zürich 17:30 → Amsterdam → Seoul 16:55 am Folgetag (15 h 25)","So 28. Feb.: Tokio Haneda 22:55 → Paris → Zürich Mo 1. März 09:50 (18 h 55)",1],
 ["SWISS nonstop zurück","Lufthansa hin, SWISS zurück","CHF 2'650","Mo 1. Feb.: Zürich 13:05 → Frankfurt → Seoul 11:00 am Folgetag (13 h 55)","So 28. Feb.: Narita 12:10 → Zürich 18:40, SWISS nonstop (14 h 30). Am 28. abends zu Hause.",0],
 ["SWISS auf beiden Strecken","SWISS und LOT via Warschau","CHF 2'703","Mo 1. Feb.: Zürich 11:50 → Warschau (SWISS) → Seoul 10:30 am Folgetag (LOT), 14 h 40","So 28. Feb.: Narita 23:00 → Warschau (LOT) → Zürich 11:55 am 1. März (SWISS), 20 h 55",0],
-["Am günstigsten","Etihad via Abu Dhabi","≈ CHF 1'730","Zürich 10:30 → Seoul 10:50 am Folgetag","Narita 17:20 → Zürich 12:05 am 1. März (7 h 25 Umsteigezeit). Mit kurzem Umsteigen, Ankunft 06:30: ≈ CHF 1'948",0]];
+["Am günstigsten (Skyscanner)","Etihad via Abu Dhabi","CHF 1'660","Mo 1. Feb.: Zürich 10:30 → Abu Dhabi → Seoul 10:50 am Folgetag (16 h 20)","So 28. Feb.: Narita 17:20 → Abu Dhabi (7 h 25 warten) → Zürich 12:05 am 1. März (26 h 45). Rückflug 1. März mit kurzem Umsteigen: CHF 1'652, braucht aber eine Hotelnacht mehr.",0]];
 $("fl").innerHTML=fl.map(f=>`<div class="card${f[5]?" best":""}"><span class="tag">${f[0]}</span><h3>${f[1]}</h3><div class="big">${f[2]}</div><dl><dt>Hin</dt><dd>${f[3]}</dd><dt>Zurück</dt><dd>${f[4]}</dd></dl></div>`).join("");
 
 const tr=[["Seoul → Busan, 9. Feb.","KTX","2 h 30","≈ CHF 70"],["Hakata → Kyoto, 10. Feb. (mit Halt in Hiroshima: siehe unten)","Shinkansen Nozomi","2 h 40","≈ CHF 181"],["Kyoto → Tokio, 18. Feb.","Shinkansen Nozomi","2 h 15","≈ CHF 155"],["Flughafen ↔ Stadt","AREX / Keikyu","30–60 min","gering"]];

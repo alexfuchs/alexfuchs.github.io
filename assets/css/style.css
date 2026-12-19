@@ -164,7 +164,8 @@ h1,h2,h3{font-weight:400}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* ---------- Schmale Bildschirme ---------- */
-@media (max-width:1100px){
+@media (max-width:1300px){
+  .logo{white-space:nowrap}
   .nav a{padding:10px 8px}
   .nav a .n{display:none}
 }

@@ -192,3 +192,8 @@ h1,h2,h3{font-weight:400}
   .head-tools .lang-row{gap:2px}
   .logo{font-size:24px}
 }
+
+/* Health: Fitnesssprüche */
+.sprueche{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.sprueche li{background:var(--ink);padding:28px 24px;min-height:140px;display:flex;align-items:center;font:400 clamp(22px,2vw,28px)/1.2 var(--serif);color:var(--paper);transition:color .2s,background .2s}
+.sprueche li:hover{color:var(--acc);background:var(--ink-2)}

@@ -208,3 +208,7 @@ h1,h2,h3{font-weight:400}
 .fund-body .art-fig{margin-bottom:var(--s2)}
 .art-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s2);margin-bottom:var(--s2)}
 .art-pair .art-fig{margin:0}
+/* grössere Artikelfotos */
+.art .art-fig{width:min(1200px,calc(100vw - 2*var(--gut)));position:relative;left:50%;transform:translateX(-50%);margin:var(--s3) 0}
+.art-fig img{aspect-ratio:auto;object-fit:contain}
+.art-pair{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}

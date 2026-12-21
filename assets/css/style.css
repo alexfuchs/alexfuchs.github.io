@@ -206,3 +206,5 @@ h1,h2,h3{font-weight:400}
 .art-fig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .art-fig figcaption{margin-top:10px;color:var(--muted);font-size:12px}
 .fund-body .art-fig{margin-bottom:var(--s2)}
+.art-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s2);margin-bottom:var(--s2)}
+.art-pair .art-fig{margin:0}

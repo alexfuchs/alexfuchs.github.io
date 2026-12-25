@@ -57,6 +57,16 @@
 </div></section>
 
 <section class="rows"><div class="wrap">
+  <div class="row reveal"><h2 data-en="Merz confronts Lavrov at the G20" data-pt="Merz confronta Lavrov no G20">Merz stellt Lawrow am G20-Gipfel zur Rede</h2><p data-en="At the G20 summit in Miami, German Chancellor Friedrich Merz calls on Russian Foreign Minister Lavrov to end the war against Ukraine. In German, with English subtitles. Video: DER SPIEGEL (Instagram), 15.12.2026." data-pt="Na cúpula do G20 em Miami, o chanceler alemão Friedrich Merz pede ao ministro russo das Relações Exteriores, Lavrov, que ponha fim à guerra contra a Ucrânia. Em alemão, com legendas em português. Vídeo: DER SPIEGEL (Instagram), 15.12.2026.">Am G20-Gipfel in Miami fordert Bundeskanzler Friedrich Merz den russischen Aussenminister Lawrow auf, den Krieg gegen die Ukraine zu beenden. Mit Untertiteln auf Deutsch, Englisch und Portugiesisch. Video: DER SPIEGEL (Instagram), 15.12.2026.</p></div>
+  <video id="merz-lawrow" controls playsinline preload="metadata" width="720" height="1280" poster="/assets/video/merz-lawrow.jpg" style="display:block;margin:0 auto;width:100%;max-width:464px;height:auto">
+    <source src="/assets/video/merz-lawrow.mp4" type="video/mp4">
+    <track kind="subtitles" src="/assets/video/merz-lawrow.en.vtt" srclang="en" label="English">
+    <track kind="subtitles" src="/assets/video/merz-lawrow.pt.vtt" srclang="pt" label="Português">
+  </video>
+  <p class="fund-meta mono" style="text-align:center"><a class="fund-link mono" href="https://www.instagram.com/reels/Dg9c3tkhxlL/" target="_blank" rel="noopener noreferrer">Instagram @spiegelmagazin →</a></p>
+</div></section>
+
+<section class="rows"><div class="wrap">
   <div class="row reveal"><h2 data-en="MAGA math by JD Vance" data-pt="A matemática MAGA de JD Vance">MAGA-Mathematik von JD Vance</h2><p data-en="Political satire: JD Vance's “MAGA math”, acted out step by step. Video: @aprilajoy (Instagram), 20.12.2026." data-pt="Sátira política: a «matemática MAGA» de JD Vance, encenada passo a passo. Vídeo: @aprilajoy (Instagram), 20.12.2026.">Politische Satire: JD Vances «MAGA-Mathematik», Schritt für Schritt vorgeführt. Video: @aprilajoy (Instagram), 20.12.2026.</p></div>
   <video controls playsinline preload="metadata" width="720" height="1280" poster="/assets/video/maga-math.jpg" style="display:block;margin:0 auto;width:100%;max-width:464px;height:auto">
     <source src="/assets/video/maga-math.mp4" type="video/mp4">
@@ -109,5 +119,19 @@
   </div>
 </footer>
 <script src="/assets/js/site.js"></script>
+<script>
+/* Untertitel folgen der Seitensprache; Deutsch ist im Video eingebrannt */
+(function(){
+  var root = document.documentElement, v = document.getElementById('merz-lawrow');
+  function sync(){
+    for (var i = 0; i < v.textTracks.length; i++) {
+      var t = v.textTracks[i];
+      t.mode = t.language === root.lang.slice(0, 2) ? 'showing' : 'disabled';
+    }
+  }
+  new MutationObserver(sync).observe(root, {attributes: true, attributeFilter: ['lang']});
+  sync();
+})();
+</script>
 </body>
 </html>
